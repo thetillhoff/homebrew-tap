@@ -2,29 +2,29 @@ class Webscan < Formula
   desc "Verifies web things"
   homepage "https://github.com/thetillhoff/webscan"
   license "MIT"
-  version "v5.5.4"
+  version "v5.5.5"
 
   on_macos do
     on_arm do
       url "#{homepage}/releases/download/#{version}/webscan_darwin_arm64"
-      sha256 "5ac34885245af4860d60bad90265736804b122cd9c4cedc08db45dcbb4d339e8"
+      sha256 "d1144ef79a2b29145d81411bdeae707270a7f91bbbbf746a3d64b7fac8f5477b"
     end
 
     on_intel do
       url "#{homepage}/releases/download/#{version}/webscan_darwin_amd64"
-      sha256 "4117036cd701860cee5626072d8195c0f152878ef971db20d4d0c0d4238ba91a"
+      sha256 "4f3d0faac3ded9b0ed33732b726ac8ea045b1d08dd9c60c66a83143dfd65d6c8"
     end
   end
 
   on_linux do
     on_arm do
       url "#{homepage}/releases/download/#{version}/webscan_linux_arm64"
-      sha256 "9f654b5c4eec9338f3cb419f393cc4a00867417e50e3718f982d991b291aa543"
+      sha256 "34f3958a0d343060d4eca5507d4ab03566c442dca9c4d3b7723c63577e58f0f9"
     end
 
     on_intel do
       url "#{homepage}/releases/download/#{version}/webscan_linux_amd64"
-      sha256 "6b96b91abb972e22840859e0018e3754b1d17b71910dbba98a7865b043bc345d"
+      sha256 "f9ea284355f92a6a3e355d449fe250162d1395207085213d415399957681a817"
     end
   end
 
