@@ -2,29 +2,29 @@ class Temingo < Formula
   desc "Minimal golang templater for websites"
   homepage "https://github.com/thetillhoff/temingo"
   license "MIT"
-  version "v3.0.51"
+  version "v3.0.52"
 
   on_macos do
     on_arm do
       url "#{homepage}/releases/download/#{version}/temingo_darwin_arm64"
-      sha256 "65b74959f51b66fa88497ba6d109835ec9bf7318d17e1428f4f0c12d298b93ee"
+      sha256 "02fa42c78facf93c5b1614e2166cebc48493c66fec8c6fb6d3bb0e84a1d524b0"
     end
 
     on_intel do
       url "#{homepage}/releases/download/#{version}/temingo_darwin_amd64"
-      sha256 "694df072498887c9b0025af8348366be2c5501d21ea0f9a001557a1459f58853"
+      sha256 "a6a475ca8997b5c7835655030fc24d9d15085b8fd5defcf276b23d18502218df"
     end
   end
 
   on_linux do
     on_arm do
       url "#{homepage}/releases/download/#{version}/temingo_linux_arm64"
-      sha256 "8d8dd34ead98e148d0e4b53e36a811b2e77194d72c31ab4ce609ac02a89ad437"
+      sha256 "05d86d5b7846d63cafce30c3f522fccdd0da8f6d1454601fa8bfb60deaa56fb7"
     end
 
     on_intel do
       url "#{homepage}/releases/download/#{version}/temingo_linux_amd64"
-      sha256 "d364f741818587214dc6acac4233ba5aa0f506e6ac2059df39e8ae9a29fb8524"
+      sha256 "36005f5d17791b5b4b46d2d191e099b9b847be455f8d9a136db547e3354fb3a8"
     end
   end
 
